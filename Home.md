@@ -1,6 +1,6 @@
 Welcome to the iHealthCare wiki!
-
-iHealthCare is a one stop solution for expensive medical diagnosis.
+<br>
+iHealthCare is a one stop solution for expensive medical diagnosis.<br>
 Using android based mobile application User can perform following operations:
 1. User can login using Facebook or google or he can register on our domain.
 2.User can start diagnosis providing minimal details, he/she will get a feel as if they are in conversation with doctor as    every response of the user is followed by an adaptive and an intelligent question. I can be a multiple choice or yes/no type.
