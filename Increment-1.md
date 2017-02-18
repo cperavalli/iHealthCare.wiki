@@ -1,9 +1,9 @@
-
+### Increment - 1 - <a href="https://github.com/Chaitanyaperavali/iHealthCare/blob/master/documents/Increment%201/Project%20Increment%201.pdf">Plan and Project Report</a> 
 ## Design Diagrams
 
 ### Architecture Diagram
 
-![Architecture](https://github.com/Chaitanyaperavali/iHealthCare)
+![](https://github.com/Chaitanyaperavali/iHealthCare/blob/master/documents/Increment%201/Architecture.JPG)
 
 ### Use Case Diagram
 
