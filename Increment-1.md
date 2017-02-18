@@ -9,9 +9,14 @@ It also helps the patient to schedule an appointment with the nearest doctor on 
 
 ### Specific features 
 
-###Diagnose: This feature makes the patient to interact with a set of possible questions on the symptoms based on the responses given by the user previously. 
-###Appointment Scheduling: This feature helps the patient to schedule an appointment with the nearest doctor on the list for the medical condition, based on the reviews from customers
-###Monitoring Health Condition: This helps the user to monitor his/her health condition based on the previous diagnosis. ###Nearby Doctors: This feature gives the patient with the nearby doctors list and it will even show the path to the location of doctors within a specified distance. 2.4 Significance This app
+###Diagnose: 
+This feature makes the patient to interact with a set of possible questions on the symptoms based on the responses given by the user previously. 
+###Appointment Scheduling: 
+This feature helps the patient to schedule an appointment with the nearest doctor on the list for the medical condition, based on the reviews from customers
+###Monitoring Health Condition: 
+This helps the user to monitor his/her health condition based on the previous diagnosis. 
+###Nearby Doctors: 
+This feature gives the patient with the nearby doctors list and it will even show the path to the location of doctors within a specified distance. 2.4 Significance This app
 
 ### Increment - 1 - <a href="https://github.com/Chaitanyaperavali/iHealthCare/blob/master/documents/Increment%201/Project%20Increment%201.pdf">Plan and Project Report</a> 
 
