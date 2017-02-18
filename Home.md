@@ -11,5 +11,5 @@ Using android based mobile application User can perform following operations:<br
 7. On the other hand, based on user condition severity, we monitor user health, posing notification questions and re-diagnosing. <br>
 8. User will be provided with a graph of his condition severity.. <br>
 
---> First increment <a href="https://github.com/Chaitanyaperavali/iHealthCare/wiki/Increment-1">wiki and documentation</a>.
+--> Increment 1 <a href="https://github.com/Chaitanyaperavali/iHealthCare/wiki/Increment-1">wiki and documentation</a>.
 
