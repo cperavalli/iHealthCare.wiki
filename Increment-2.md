@@ -18,6 +18,24 @@ This helps the user to monitor his/her health condition based on the previous di
 ###Nearby Doctors: 
 This feature gives the patient with the nearby doctors list and it will even show the path to the location of doctors within a specified distance. 2.4 Significance This app
 
+### Click on the <a href="https://www.fluidui.com/editor/live/livePreview/cF8yRHFVT1hUYVp3ZlJpbWV1RWNtczRsMWZkbTJlSzU1UA==">link</a> to experience UI. Feel free to click on buttons. :)
+
+## Design Diagrams
+
+### Architecture Diagram
+
+![](https://github.com/Chaitanyaperavali/iHealthCare/blob/master/documents/Increment%201/Architecture.JPG)
+
+### Use Case Diagram
+
+![Use case](https://github.com/Chaitanyaperavali/iHealthCare/blob/master/documents/Increment%201/useCaseDiagram.JPG)
+
+## Wire Frames
+
+### Project Flow
+
+![Project flow](https://github.com/Chaitanyaperavali/iHealthCare/blob/master/documents/Increment%201/project_flow_inc_1.JPG)
+
 ### Increment - 2 - <a href="https://github.com/Chaitanyaperavali/iHealthCare/blob/master/documents/Increment%202/Increment%202.pdf">Plan and Project Report</a> 
 
 For the second increment, we are modifying the user interface and implementing Google Authentication, Facebook Authentication,implementing Signup screens which fetch user details,displaying diagnosis questions.Apart from these, we updated the Class diagram and created test cases and integrating all the modules.
@@ -36,23 +54,7 @@ API’s to be Implemented:
 •	Google Maps API
 
 
-### Click on the <a href="https://www.fluidui.com/editor/live/livePreview/cF8yRHFVT1hUYVp3ZlJpbWV1RWNtczRsMWZkbTJlSzU1UA==">link</a> to experience UI. Feel free to click on buttons. :)
 
-## Design Diagrams
-
-### Architecture Diagram
-
-![](https://github.com/Chaitanyaperavali/iHealthCare/blob/master/documents/Increment%201/Architecture.JPG)
-
-### Use Case Diagram
-
-![Use case](https://github.com/Chaitanyaperavali/iHealthCare/blob/master/documents/Increment%201/useCaseDiagram.JPG)
-
-## Wire Frames
-
-### Project Flow
-
-![Project flow](https://github.com/Chaitanyaperavali/iHealthCare/blob/master/documents/Increment%201/project_flow_inc_1.JPG)
 
 ### Introduction Screen
 
