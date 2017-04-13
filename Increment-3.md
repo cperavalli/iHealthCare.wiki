@@ -37,7 +37,7 @@ Dates:
 
 ![](https://github.com/Chaitanyaperavali/iHealthCare/blob/sindhu/documents/Increment%203/gender.jpeg)
 
-** Symptoms:**
+**Symptoms:**
   Here user can select the symptoms of a patient and then next button enables. If he clicks the next button then it takes to the questions screen.
 
 
