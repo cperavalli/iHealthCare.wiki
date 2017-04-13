@@ -1,7 +1,7 @@
-Objective:
+**Objective:**
 
 The core idea is to build an intelligent and adaptive symptom checker and to provide the patient with the potential diagnoses and recommend doctor accordingly. Scheduling an appointment with the doctor, if required. To create a unique platform where the application asks patient, possible set of questions on symptoms based on his previous responses and diagnose intelligently. Provides patient with the possible health conditions along with severity and description of the same. It also helps the patient to schedule an appointment with the nearest doctor on the list for medical condition.
 
-Specific features
+**Specific features**
 
 ###Diagnose: This feature makes the patient to interact with a set of possible questions on the symptoms based on the responses given by the user previously. ###Appointment Scheduling: This feature helps the patient to schedule an appointment with the nearest doctor on the list for the medical condition, based on the reviews from customers ###Monitoring Health Condition: This helps the user to monitor his/her health condition based on the previous diagnosis. ###Nearby Doctors: This feature gives the patient with the nearby doctors list and it will even show the path to the location of doctors within a specified distance. 2.4 Significance This app
