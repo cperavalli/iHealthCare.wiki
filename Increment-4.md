@@ -1,6 +1,6 @@
 **_Objective:_**
 
-## # The core idea is to build an intelligent and adaptive symptom checker and to provide the patient with the potential diagnoses and recommend doctor accordingly. Scheduling an appointment with the doctor, if required. To create a unique platform where the application asks patient, possible set of questions on symptoms based on his previous responses and diagnose intelligently. Provides patient with the possible health conditions along with severity and description of the same. It also helps the patient to schedule an appointment with the nearest doctor on the list for medical condition.
+### The core idea is to build an intelligent and adaptive symptom checker and to provide the patient with the potential diagnoses and recommend doctor accordingly. Scheduling an appointment with the doctor, if required. To create a unique platform where the application asks patient, possible set of questions on symptoms based on his previous responses and diagnose intelligently. Provides patient with the possible health conditions along with severity and description of the same. It also helps the patient to schedule an appointment with the nearest doctor on the list for medical condition.
 
 Specific features
 
